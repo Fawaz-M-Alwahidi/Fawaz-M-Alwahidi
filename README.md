@@ -1,36 +1,31 @@
- Hi, I'm Fawaz 👋
 
-AI Engineer | Python Developer | Building ML & LLM-powered systems
+# Hi, I'm Fawaz Alwahidi 👋
 
----
+**Python Developer | Machine Learning & Artificial Intelligence**
 
- 🚀 About Me
-I build intelligent systems using Python, focusing on Machine Learning, Deep Learning, and LLM-based applications.  
-I enjoy turning ideas into real-world AI solutions.
+I build Python-based applications and data-driven solutions, with a focus on Machine Learning, Artificial Intelligence, and problem-solving.
 
----
+Currently involved in Machine Learning training at **FlyRank**.
 
- 🛠️ Tech Stack
-- Python
-- Machine Learning
-- Deep Learning
-- NLP
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## Areas of Interest
+
+- Machine Learning & Artificial Intelligence
+- Data Analysis & Visualization
 - Data Structures & Algorithms
-- APIs & Backend Development
+- Intelligent Systems
 
----
+## 🔗 Explore My Work
 
- 📌 Current Focus
-- Building real-world AI projects
-- Improving system design & problem solving
-- Exploring LLM applications
+[![Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/Fawaz-M-Alwahidi?tab=repositories)
 
----
+## 📫 Contact
 
- 📂 Projects
-Coming soon...
-
----
-
- 📫 Contact
-Email: fawazalwahidi@gmail.com
+[fawazalwahidi@gmail.com](mailto:fawazalwahidi@gmail.com)
